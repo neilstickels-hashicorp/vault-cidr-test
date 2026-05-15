@@ -1,0 +1,12 @@
+{
+  "mappings": [
+    {
+      "svcAccount":  "test",
+      "CIDRs":       ["10.10.100.0/24"]
+    },
+    {
+      "svcAccount":  "entity_2de3e2fe",
+      "CIDRs":       ["10.10.0.0/16","99.145.202.0/24"]
+    }
+  ]
+}
